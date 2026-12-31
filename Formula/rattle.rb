@@ -13,7 +13,7 @@ class Rattle < Formula
   on_linux do
     on_intel do
       url "https://github.com/rfe-org/rattle-for-everyone/releases/download/v0.1.0/rattle-0.1.0-x86_64-linux.tar.gz"
-      sha256 "<YOUR_SHA256_HASH>"
+      sha256 "c88413d75b7133dba63db1866f9a5101f3d683e49c0fcea21b9b264bcfdebf93"
     end
   end
 
