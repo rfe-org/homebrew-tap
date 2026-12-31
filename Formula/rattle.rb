@@ -1,9 +1,3 @@
-# rattle-cli (v0.1.0)
-
-> **Experimental & Unaudited:** `rattle` v0.1.0 is an early, unaudited CLI for Rattle for Everyone (RFE). Run verification on untrusted packages inside an isolated container or VM.
-
-Command-line client for installing, verifying, and registering packages against a static RFE registry.
-
 class Rattle < Formula
   desc "Static, cryptographically verified package manager for Rattle for Everyone (RFE)"
   homepage "https://github.com/rfe-org/rattle-for-everyone"
